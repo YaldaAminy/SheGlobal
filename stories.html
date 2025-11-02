@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SheGlobal - Stories</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="bg-primary text-white p-3">
+    <div class="container d-flex justify-content-between align-items-center">
+      <h1 class="h3">SheGlobal</h1>
+      <nav>
+        <ul class="nav">
+          <li class="nav-item"><a class="nav-link text-white" href="index.html"><i class="fas fa-home"></i> Home</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="stories.html"><i class="fas fa-book-open"></i> Stories</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Stories Section -->
+  <section class="stories-section py-5">
+    <div class="container">
+      <h2 class="mb-4 text-center">Inspiring Stories</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card mb-4">
+            <img src="story1.jfif" class="card-img-top" alt="Story 1">
+            <div class="card-body">
+              <h5 class="card-title">Maria Gonzalez</h5>
+              <p class="card-text">Empowering girls through education in Latin America.</p>
+              <a href="#" class="btn btn-outline-primary"><i class="fas fa-arrow-right"></i> Read More</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card mb-4">
+            <img src="story2.jfif" class="card-img-top" alt="Story 2">
+            <div class="card-body">
+              <h5 class="card-title">Aisha Ahmed</h5>
+              <p class="card-text">Leading sustainable development projects in Africa.</p>
+              <a href="#" class="btn btn-outline-primary"><i class="fas fa-arrow-right"></i> Read More</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card mb-4">
+            <img src="story3.jfif" class="card-img-top" alt="Story 3">
+            <div class="card-body">
+              <h5 class="card-title">Sophie Dubois</h5>
+              <p class="card-text">Innovating in tech for women’s safety in Europe.</p>
+              <a href="#" class="btn btn-outline-primary"><i class="fas fa-arrow-right"></i> Read More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+   <div class="text-center mb-4">
+  <button id="toggleStories" class="btn btn-primary me-2">Hide Stories</button>
+  <button id="addStory" class="btn btn-success">Add New Story</button>
+</div>
+
+ <div class="container">
+  <h2 class="mb-4 text-center">Stories Loaded from JSON</h2>
+  <div id="fetchedStories" class="row"></div>
+  <p id="loadingStatus" class="text-center my-3">Loading stories...</p>
+</div>
+
+
+  <!-- Stories Table Section -->
+<section class="stories-table py-5 bg-light">
+  <div class="container">
+    <h3 class="mb-4 text-center">Recent Achievements</h3>
+    <div class="table-responsive">
+      <table class="table table-striped table-bordered">
+        <thead class="table-primary">
+          <tr>
+            <th>Name</th>
+            <th>Country</th>
+            <th>Field</th>
+            <th>Achievement</th>
+            <th>Year</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Maria Gonzalez</td>
+            <td>Mexico</td>
+            <td>Education</td>
+            <td>Launched girls' education program</td>
+            <td>2023</td>
+          </tr>
+          <tr>
+            <td>Aisha Ahmed</td>
+            <td>Kenya</td>
+            <td>Sustainable Development</td>
+            <td>Community solar energy project</td>
+            <td>2024</td>
+          </tr>
+          <tr>
+            <td>Sophie Dubois</td>
+            <td>France</td>
+            <td>Technology</td>
+            <td>Developed women's safety app</td>
+            <td>2022</td>
+          </tr>
+          <tr>
+            <td>Lina Chen</td>
+            <td>China</td>
+            <td>Science</td>
+            <td>Published research on renewable energy</td>
+            <td>2023</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="bg-primary text-white py-4">
+    <div class="container d-flex justify-content-between align-items-center flex-column flex-md-row">
+      <p class="mb-2 mb-md-0">&copy; 2025 SheGlobal. All Rights Reserved.</p>
+      <div>
+        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

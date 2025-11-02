@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Maria Gonzalez",
+    "country": "Mexico",
+    "field": "Education",
+    "achievement": "Launched girls' education program",
+    "year": 2023,
+    "image": "images/story1.jpg"
+  },
+  {
+    "name": "Aisha Ahmed",
+    "country": "Kenya",
+    "field": "Sustainable Development",
+    "achievement": "Community solar energy project",
+    "year": 2024,
+    "image": "images/story2.jpg"
+  },
+  {
+    "name": "Sophie Dubois",
+    "country": "France",
+    "field": "Technology",
+    "achievement": "Developed women's safety app",
+    "year": 2022,
+    "image": "images/story3.jpg"
+  }
+]
